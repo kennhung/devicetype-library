@@ -1,0 +1,13 @@
+---
+manufacturer: Mellanox
+model: BF2M516C
+description: BlueField-2 E-Series DPU 100GbE Network Card (MBF2M516C-EENOT, MBF2M516C-CESOT)
+interfaces:
+  - name: '{module}-100GbE-0'
+    label: '1'
+    type: 100gbase-x-qsfp28
+  - name: '{module}-100GbE-1'
+    label: '2'
+    type: 100gbase-x-qsfp28
+  - name: '{module}-Ethernet-0'
+    type: 1000base-t
